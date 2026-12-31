@@ -294,6 +294,11 @@ Tank's health is devastating and its price appears to cancel it. Three hundred h
 
 The baseline is unmoved at 62% either way; the tank arm collapses from 90% to 68%. So "tank is mispriced" is really "tank is mispriced *at a 400-tick horizon*". Given a match long enough for them to cross the map, tanks are only slightly worse than basics, not dramatically so. The tick cap is not a neutral parameter for slow units, and no measurement here had accounted for that.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/unit-swaps-dark.png">
+  <img src="images/unit-swaps.png" width="760" alt="Defender holds out of 40 matches for each attacker unit swap: basic 25, shielded full profile 0, shield 2 only 0, shielded body without shield 29, tank full profile 36, tank health at basic's price 0, tank speed only 26, healer body without heal 27. 400-tick matches.">
+</picture>
+
 ### Do these conclusions survive a different defender?
 
 Every number above was measured against `defender_baseline`, which places a tower the moment it can afford one — and is therefore broke almost always. Measured, it has more than one legal action on **2.3%** of its turns. That is a property of the strategy, not the economy: a defender that banks instead would face a full menu constantly.
